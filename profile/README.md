@@ -15,6 +15,16 @@
   &nbsp;
   [![itch.io](https://img.shields.io/badge/itch.io-wristandpocket-FA5C5C?style=flat-square&logo=itchdotio&logoColor=white)](https://wristandpocket.itch.io/)
   &nbsp;
+  [![X](https://img.shields.io/badge/X-@wristandpocket-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/wristandpocket)
+  &nbsp;
+  [![Bluesky](https://img.shields.io/badge/Bluesky-@wristandpocket.dev-0285FF?style=flat-square&logo=bluesky&logoColor=white)](https://bsky.app/profile/wristandpocket.dev)
+  &nbsp;
+  [![Threads](https://img.shields.io/badge/Threads-@wristandpocket.dev-000000?style=flat-square&logo=threads&logoColor=white)](https://www.threads.com/@wristandpocket.dev)
+  &nbsp;
+  [![Instagram](https://img.shields.io/badge/Instagram-@wristandpocket.dev-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/wristandpocket.dev/)
+  &nbsp;
+  [![TikTok](https://img.shields.io/badge/TikTok-@wristandpocket.dev-000000?style=flat-square&logo=tiktok&logoColor=white)](https://www.tiktok.com/@wristandpocket.dev)
+  &nbsp;
   [![Founder](https://img.shields.io/badge/Founder-sivochka.com-C77DFF?style=flat-square)](https://sivochka.com/)
   &nbsp;
   [![GitHub followers](https://img.shields.io/github/followers/wristandpocket?label=Follow&style=social)](https://github.com/wristandpocket)
